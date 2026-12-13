@@ -16,12 +16,6 @@
 
 I'm a 3rd-year **Information Science** undergraduate at **RV College of Engineering, Bengaluru**. I build software for autonomous navigation, perception, and full-stack systems.
 
-- **Team Lead, Astra Robotics** (Dec 2026 – Present) — RVCE's student-run robotics club
-- **National Service Scheme (NSS)** (Nov 2024 – Present)
-- **Open Source**: 2 merged PRs in Gazebo (`gz-sim`) and a GSoC proposal submitted to Open Robotics (OSRF)
-
----
-
 ## Tech Stack
 
 **Languages**
@@ -94,10 +88,22 @@ An autonomous swarm of holonomic robots built for the national-level e-Yantra ch
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vaibhavs006&theme=default" alt="Repos per Language" width="47%"/>
-  <img src="https://streak-stats.demolab.com/?user=Vaibhavs006&theme=default&border_radius=8" alt="GitHub Streak" width="47%"/>
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vaibhavs006&theme=default&v=2"
+    alt="Repositories per Language"
+    width="47%"
+  />
+  <img
+    src="https://streak-stats.demolab.com/?user=Vaibhavs006&theme=default&border_radius=8&v=2"
+    alt="GitHub Streak"
+    width="47%"
+  />
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/c2410c/Vaibhavs006" alt="Contribution Heatmap" width="95%"/>
+  <img
+    src="https://ghchart.rshah.org/c2410c/Vaibhavs006?v=2"
+    alt="GitHub Contribution Chart"
+    width="95%"
+  />
 </p>
